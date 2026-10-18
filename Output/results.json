@@ -1,0 +1,38 @@
+{
+  "configuration": {
+    "epochs": 5,
+    "batch_size": 64,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "device": "cpu",
+    "seed": 42
+  },
+  "timing_note": "Training time covers the training epochs only; it excludes dataset loading and final test-set evaluation.",
+  "models": {
+    "MLP": {
+      "test_accuracy": 0.9722,
+      "trainable_parameters": 101770,
+      "training_seconds": 21.349951900017913,
+      "training_loss": [
+        0.2580222454746564,
+        0.11175389754374822,
+        0.0784206479087472,
+        0.06101167184660832,
+        0.04827151095817486
+      ]
+    },
+    "CNN": {
+      "test_accuracy": 0.9885,
+      "trainable_parameters": 421642,
+      "training_seconds": 51.981703000026755,
+      "training_loss": [
+        0.13767540726910035,
+        0.04255173495244235,
+        0.028776873139074694,
+        0.02184055782013262,
+        0.017044263701152522
+      ]
+    }
+  },
+  "training_curve_file": "c:\\kode\\IKT466\\MNIST\\Output\\training_curves.png"
+}
