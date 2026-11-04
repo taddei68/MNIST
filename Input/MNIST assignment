@@ -1,0 +1,109 @@
+# 07 - MNIST Assignment
+
+## Goal
+
+Train two different neural network models (MLP and CNN) on the MNIST dataset and compare their performance.
+
+> Note: You CAN and I encourage you to use the torch library for everything in this assignment.
+
+---
+
+# Task
+
+## 1. Load the MNIST dataset
+
+Load the MNIST dataset from:
+
+```python
+torchvision.datasets
+```
+
+---
+
+## 2. Create and train two models
+
+### Model A: Simple MLP
+
+- Flatten image
+- Fully connected layers
+
+### Model B: Simple CNN
+
+- Convolution layers
+- Linear classification head
+
+---
+
+## 3. Training setup
+
+Train both models using:
+
+- The same number of epochs
+- The same optimizer
+- The same learning rate
+
+---
+
+## 4. Report
+
+Report the following for both models:
+
+### Final test accuracy
+
+- Final test accuracy for both models
+
+### Number of parameters
+
+- Total trainable parameters
+
+### Training time
+
+- Total training time
+
+---
+
+## 5. Plot training progress
+
+Create a simple plot showing:
+
+- Training loss over epochs
+
+and/or
+
+- Accuracy over epochs
+
+---
+
+## 6. Describe your findings
+
+Discuss and explain the results.
+
+---
+
+# What to Submit
+
+## Training code
+
+Submit:
+
+- Python script, or
+- Jupyter Notebook
+
+## Short report
+
+Include:
+
+### Accuracy and parameter count
+
+For both models:
+
+- Accuracy
+- Number of trainable parameters
+
+### Training curves
+
+- Plot(s) of loss and/or accuracy
+
+### Discussion
+
+A short explanation of the performance differences between the MLP and the CNN.

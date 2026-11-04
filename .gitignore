@@ -1,5 +1,6 @@
 ﻿.venv/
 Data/
+Journal/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
