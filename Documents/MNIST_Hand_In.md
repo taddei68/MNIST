@@ -32,3 +32,7 @@ Overall, the CNN was the stronger model for this assignment. It produced both hi
 ## Development environment and code agent
 
 This project was developed in VS Code using the Copilot SDK AI coding agent. The implementation was run in a local Python 3.10+ virtual environment (.venv) on the Windows environment used for the project.
+
+## GitHub repository
+
+The source code and project files are available at: https://github.com/taddei68/MNIST.git
